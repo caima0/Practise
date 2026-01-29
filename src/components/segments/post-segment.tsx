@@ -24,7 +24,7 @@ export function PostSegment() {
         <img
           src="https://cdn.britannica.com/34/235834-050-C5843610/two-different-breeds-of-cats-side-by-side-outdoors-in-the-garden.jpg"
           alt="Post"
-          className="rounded-sm max-w-125"
+          className="rounded-sm max-w-130"
         />
       </div>
       <div className="flex justify-between ml-6 mr-6">

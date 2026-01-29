@@ -13,7 +13,7 @@ export default function App() {
     <div>
       <HeaderSegment />
       <div className="bg-gray-50 rounded-xl rounded-t-none">
-        <div className="flex pt-8 pb-8 pl-20 pr-20 gap-8 ">
+        <div className="flex pt-8 pb-8 pl-15 pr-15 gap-8 ">
           <div>
             <ActivitySegment />
             <ExploreSegment />
